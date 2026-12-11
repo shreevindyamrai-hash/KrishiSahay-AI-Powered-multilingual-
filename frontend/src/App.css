@@ -1,0 +1,190 @@
+/* ==========================
+   GOOGLE FONT
+========================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"Poppins",sans-serif;
+    background:#f5fff5;
+    color:#222;
+    overflow-x:hidden;
+    transition:0.3s;
+}
+
+/* ==========================
+   LINKS
+========================== */
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+button{
+    font-family:inherit;
+    cursor:pointer;
+    border:none;
+    outline:none;
+}
+
+/* ==========================
+   INPUTS
+========================== */
+
+input,
+textarea,
+select{
+
+    font-family:inherit;
+    outline:none;
+
+}
+
+/* ==========================
+   IMAGES
+========================== */
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+/* ==========================
+   CONTAINER
+========================== */
+
+.container{
+
+    width:90%;
+    max-width:1300px;
+    margin:auto;
+
+}
+
+/* ==========================
+   SECTION
+========================== */
+
+section{
+
+    padding:70px 0;
+
+}
+
+/* ==========================
+   HEADINGS
+========================== */
+
+h1,h2,h3,h4{
+
+    font-weight:700;
+
+}
+
+/* ==========================
+   DARK THEME
+========================== */
+
+body.dark-theme{
+
+    background:#121212;
+    color:#ffffff;
+
+}
+
+body.dark-theme input,
+body.dark-theme textarea,
+body.dark-theme select{
+
+    background:#1f1f1f;
+    color:white;
+    border:1px solid #444;
+
+}
+
+body.dark-theme .dashboard-card,
+body.dark-theme .feature-card,
+body.dark-theme .hero-card,
+body.dark-theme .login-box,
+body.dark-theme .signup-box{
+
+    background:#1e1e1e;
+    color:white;
+
+}
+
+/* ==========================
+   SCROLLBAR
+========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#edf7ed;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2e7d32;
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#1b5e20;
+
+}
+
+/* ==========================
+   ANIMATION
+========================== */
+
+.fade-in{
+
+    animation:fadeIn 0.8s ease;
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+transform:translateY(20px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}

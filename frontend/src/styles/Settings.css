@@ -1,0 +1,413 @@
+/* =========================================================
+   KRISHISAHAY - SETTINGS PAGE
+   ========================================================= */
+
+.settings-page {
+    min-height: 100vh;
+    padding: 40px 20px 60px;
+    background: #f5f8f6;
+    box-sizing: border-box;
+}
+
+/* =========================================================
+   MAIN CONTAINER
+   ========================================================= */
+
+.settings-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* =========================================================
+   PAGE HEADER
+   ========================================================= */
+
+.settings-container h1 {
+    margin: 0;
+    font-size: 34px;
+    font-weight: 700;
+    color: #14532d;
+    letter-spacing: -0.5px;
+}
+
+.settings-description {
+    margin: 8px 0 30px;
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* =========================================================
+   SETTINGS CARD
+   ========================================================= */
+
+.settings-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+
+    width: 100%;
+    padding: 26px;
+    margin-bottom: 20px;
+
+    background: #ffffff;
+    border: 1px solid #e2e8e4;
+    border-radius: 16px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+
+    box-sizing: border-box;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.settings-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================================================
+   SETTINGS ICON
+   ========================================================= */
+
+.settings-icon {
+    width: 56px;
+    height: 56px;
+
+    min-width: 56px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #e8f5ec;
+    color: #198754;
+
+    border-radius: 14px;
+
+    font-size: 25px;
+}
+
+/* =========================================================
+   CONTENT
+   ========================================================= */
+
+.settings-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.settings-content h2 {
+    margin: 0 0 7px;
+
+    color: #1f2937;
+
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.settings-content p {
+    margin: 0 0 18px;
+
+    color: #6b7280;
+
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =========================================================
+   SELECT DROPDOWN
+   ========================================================= */
+
+.settings-content select {
+    width: 100%;
+    max-width: 350px;
+
+    padding: 12px 42px 12px 14px;
+
+    border: 1px solid #cbd5d1;
+    border-radius: 9px;
+
+    background-color: #ffffff;
+
+    color: #1f2937;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    outline: none;
+
+    cursor: pointer;
+
+    appearance: auto;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.settings-content select:hover {
+    border-color: #198754;
+}
+
+.settings-content select:focus {
+    border-color: #198754;
+
+    box-shadow:
+        0 0 0 3px rgba(25, 135, 84, 0.12);
+}
+
+/* =========================================================
+   CURRENT LANGUAGE / UNIT
+   ========================================================= */
+
+.selected-language {
+    margin-top: 12px;
+
+    color: #6b7280;
+
+    font-size: 13px;
+}
+
+.selected-language strong {
+    color: #198754;
+    font-weight: 700;
+}
+
+/* =========================================================
+   NOTIFICATION OPTIONS
+   ========================================================= */
+
+.setting-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 17px 0;
+
+    border-top: 1px solid #edf1ee;
+}
+
+.setting-option:first-of-type {
+    margin-top: 5px;
+}
+
+.setting-option > div {
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+
+    flex: 1;
+}
+
+.setting-option strong {
+    color: #1f2937;
+
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.setting-option span {
+    color: #6b7280;
+
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* =========================================================
+   TOGGLE BUTTON
+   ========================================================= */
+
+.toggle-button {
+    position: relative;
+
+    width: 50px;
+    height: 28px;
+
+    min-width: 50px;
+
+    padding: 0;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #cbd5d1;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.toggle-button:hover {
+    box-shadow: 0 0 0 4px rgba(25, 135, 84, 0.08);
+}
+
+/* =========================================================
+   TOGGLE CIRCLE
+   ========================================================= */
+
+.toggle-button span {
+    position: absolute;
+
+    top: 4px;
+    left: 4px;
+
+    width: 20px;
+    height: 20px;
+
+    background: #ffffff;
+
+    border-radius: 50%;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.18);
+
+    transition:
+        transform 0.25s ease;
+}
+
+/* =========================================================
+   ACTIVE TOGGLE
+   ========================================================= */
+
+.toggle-button.active {
+    background: #198754;
+}
+
+.toggle-button.active span {
+    transform: translateX(22px);
+}
+
+/* =========================================================
+   KEYBOARD ACCESSIBILITY
+   ========================================================= */
+
+.toggle-button:focus-visible {
+    outline: none;
+
+    box-shadow:
+        0 0 0 3px rgba(25, 135, 84, 0.25);
+}
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    .settings-page {
+        padding: 30px 15px 50px;
+    }
+
+    .settings-container h1 {
+        font-size: 28px;
+    }
+
+    .settings-description {
+        font-size: 14px;
+        margin-bottom: 24px;
+    }
+
+    .settings-card {
+        gap: 16px;
+        padding: 20px;
+        border-radius: 14px;
+    }
+
+    .settings-icon {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+
+        border-radius: 12px;
+
+        font-size: 21px;
+    }
+
+    .settings-content h2 {
+        font-size: 18px;
+    }
+
+    .settings-content p {
+        font-size: 13px;
+    }
+
+    .settings-content select {
+        max-width: 100%;
+    }
+}
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .settings-page {
+        padding: 25px 12px 40px;
+    }
+
+    .settings-container h1 {
+        font-size: 25px;
+    }
+
+    .settings-card {
+        padding: 17px;
+
+        gap: 13px;
+    }
+
+    .settings-icon {
+        width: 43px;
+        height: 43px;
+        min-width: 43px;
+
+        font-size: 19px;
+    }
+
+    .settings-content h2 {
+        font-size: 16px;
+    }
+
+    .settings-content p {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .setting-option {
+        gap: 10px;
+    }
+
+    .setting-option strong {
+        font-size: 14px;
+    }
+
+    .setting-option span {
+        font-size: 12px;
+    }
+
+    .toggle-button {
+        width: 46px;
+        height: 26px;
+        min-width: 46px;
+    }
+
+    .toggle-button span {
+        width: 18px;
+        height: 18px;
+
+        top: 4px;
+        left: 4px;
+    }
+
+    .toggle-button.active span {
+        transform: translateX(20px);
+    }
+}

@@ -1,0 +1,197 @@
+/* ==========================================
+   FOOTER
+========================================== */
+
+.footer{
+
+    margin-top:100px;
+
+    background:linear-gradient(135deg,#1B4332,#2E7D32);
+
+    color:white;
+
+    padding-top:60px;
+
+}
+
+.footer-container{
+
+    max-width:1300px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr 1fr 1fr;
+
+    gap:50px;
+
+    padding:0 40px 50px;
+
+}
+
+.footer-about h2{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:30px;
+
+    margin-bottom:20px;
+
+}
+
+.footer-about p{
+
+    color:#E8F5E9;
+
+    line-height:1.8;
+
+    max-width:420px;
+
+}
+
+.footer-links{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.footer-links h3{
+
+    margin-bottom:20px;
+
+    font-size:20px;
+
+}
+
+.footer-links a{
+
+    text-decoration:none;
+
+    color:#E8F5E9;
+
+    margin-bottom:14px;
+
+    transition:.3s;
+
+}
+
+.footer-links a:hover{
+
+    color:white;
+
+    transform:translateX(6px);
+
+}
+
+.footer-social h3{
+
+    margin-bottom:20px;
+
+}
+
+.social-icons{
+
+    display:flex;
+
+    gap:18px;
+
+}
+
+.social-icons a{
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.15);
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    color:white;
+
+    font-size:22px;
+
+    transition:.35s;
+
+}
+
+.social-icons a:hover{
+
+    background:white;
+
+    color:#2E7D32;
+
+    transform:translateY(-6px);
+
+}
+
+.copyright{
+
+    border-top:1px solid rgba(255,255,255,.2);
+
+    text-align:center;
+
+    padding:20px;
+
+    color:#E8F5E9;
+
+    font-size:15px;
+
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:1000px){
+
+.footer-container{
+
+grid-template-columns:1fr 1fr;
+
+}
+
+}
+
+@media(max-width:650px){
+
+.footer-container{
+
+grid-template-columns:1fr;
+
+text-align:center;
+
+}
+
+.footer-about h2{
+
+justify-content:center;
+
+}
+
+.footer-about p{
+
+margin:auto;
+
+}
+
+.social-icons{
+
+justify-content:center;
+
+}
+
+}

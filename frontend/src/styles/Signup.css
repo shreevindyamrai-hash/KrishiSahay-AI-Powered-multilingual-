@@ -1,0 +1,114 @@
+.signup-page{
+
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+background:linear-gradient(135deg,#dfffe2,#ffffff);
+
+}
+
+.signup-box{
+
+width:450px;
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.12);
+
+}
+
+.signup-box h1{
+
+text-align:center;
+color:#2e7d32;
+margin-bottom:10px;
+
+}
+
+.signup-box p{
+
+text-align:center;
+margin-bottom:30px;
+color:#666;
+
+}
+
+.input-box{
+
+display:flex;
+align-items:center;
+background:#f3f3f3;
+padding:14px;
+margin-bottom:18px;
+border-radius:10px;
+
+}
+
+.input-box svg{
+
+margin-right:10px;
+color:#2e7d32;
+
+}
+
+.input-box input{
+
+width:100%;
+border:none;
+background:none;
+font-size:16px;
+
+}
+
+.signup-box button{
+
+width:100%;
+padding:15px;
+background:#2e7d32;
+color:white;
+font-size:17px;
+font-weight:bold;
+border-radius:10px;
+transition:.3s;
+
+}
+
+.signup-box button:hover{
+
+background:#1b5e20;
+
+}
+
+.login-link{
+
+text-align:center;
+margin-top:25px;
+
+}
+
+.login-link a{
+
+margin-left:5px;
+color:#2e7d32;
+font-weight:bold;
+
+}
+
+.input-box select {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+  color: #555;
+  cursor: pointer;
+}
+
+.input-box select:invalid {
+  color: #777;
+}
+
+.input-box select option {
+  color: #333;
+}

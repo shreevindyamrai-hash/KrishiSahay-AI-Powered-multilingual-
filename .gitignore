@@ -1,0 +1,37 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded user files
+backend/uploads/
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+dist-ssr/
+
+# Editor and system files
+.vscode/
+.idea/
+.refact/
+.DS_Store
+
+# Logs
+*.log
+
+# Local configuration
+*.local
+Project Report.pdf
+backend/test_gemini.py

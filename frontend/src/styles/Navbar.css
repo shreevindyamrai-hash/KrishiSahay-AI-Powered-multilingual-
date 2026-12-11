@@ -1,0 +1,731 @@
+/* =========================================================
+   KRISHISAHAY NAVBAR
+========================================================= */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+
+  width: calc(100% - 32px);
+  max-width: 1450px;
+
+  padding: 12px 24px;
+  margin: 16px auto;
+
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(34, 197, 94, 0.12);
+  border-radius: 20px;
+
+  box-shadow:
+    0 8px 30px rgba(22, 101, 52, 0.10);
+
+  position: sticky;
+  top: 16px;
+  z-index: 1000;
+
+  backdrop-filter: blur(12px);
+
+  transition:
+    background 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+.navbar:hover {
+  box-shadow:
+    0 12px 35px rgba(22, 101, 52, 0.15);
+}
+
+
+/* =========================================================
+   LOGO
+========================================================= */
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  text-decoration: none;
+
+  flex-shrink: 0;
+
+  transition: transform 0.3s ease;
+}
+
+.navbar-logo:hover {
+  transform: translateY(-2px);
+}
+
+
+/* Leaf circle */
+
+.logo-circle {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #166534,
+    #22c55e
+  );
+
+  color: white;
+
+  font-size: 22px;
+
+  box-shadow:
+    0 5px 15px rgba(34, 197, 94, 0.30);
+
+  animation: leafFloat 3s ease-in-out infinite;
+}
+
+@keyframes leafFloat {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+
+/* Logo text */
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.logo-text h2 {
+  margin: 0;
+
+  font-size: 22px;
+  font-weight: 800;
+
+  color: #14532d;
+
+  letter-spacing: -0.5px;
+}
+
+.logo-text h2 span {
+  color: #16a34a;
+}
+
+.logo-text small {
+  margin-top: 3px;
+
+  font-size: 10px;
+  font-weight: 500;
+
+  color: #6b7280;
+
+  letter-spacing: 0.2px;
+}
+
+
+/* =========================================================
+   NAVIGATION LINKS
+========================================================= */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+
+  gap: 6px;
+
+  list-style: none;
+
+  margin: 0;
+  padding: 0;
+
+  flex: 1;
+  justify-content: center;
+}
+
+.nav-links li {
+  position: relative;
+}
+
+.nav-links a {
+  display: block;
+
+  padding: 9px 11px;
+
+  text-decoration: none;
+
+  color: #374151;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  border-radius: 10px;
+
+  position: relative;
+
+  transition:
+    color 0.25s ease,
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.nav-links a:hover {
+  color: #15803d;
+
+  background: rgba(34, 197, 94, 0.08);
+
+  transform: translateY(-2px);
+}
+
+
+/* Active page */
+
+.nav-links a.active {
+  color: #15803d;
+
+  background: rgba(34, 197, 94, 0.10);
+}
+
+
+/* Animated active underline */
+
+.nav-links a.active::after {
+  content: "";
+
+  position: absolute;
+
+  left: 50%;
+  bottom: 3px;
+
+  width: 22px;
+  height: 3px;
+
+  border-radius: 10px;
+
+  background: #22c55e;
+
+  transform: translateX(-50%);
+
+  animation: activeLine 0.3s ease;
+}
+
+@keyframes activeLine {
+
+  from {
+    width: 0;
+    opacity: 0;
+  }
+
+  to {
+    width: 22px;
+    opacity: 1;
+  }
+}
+
+
+/* =========================================================
+   RIGHT SIDE ACTIONS
+========================================================= */
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  flex-shrink: 0;
+}
+
+
+/* Theme button */
+
+.theme-toggle {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  border: 1px solid #e5e7eb;
+
+  background: #ffffff;
+
+  color: #374151;
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background: #f0fdf4;
+
+  color: #16a34a;
+
+  transform: rotate(20deg) scale(1.08);
+}
+
+
+/* Login */
+
+.login-btn {
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+
+  padding: 10px 18px;
+
+  border-radius: 999px;
+
+  background: linear-gradient(
+    135deg,
+    #15803d,
+    #22c55e
+  );
+
+  color: white;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  box-shadow:
+    0 5px 15px rgba(34, 197, 94, 0.25);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 20px rgba(34, 197, 94, 0.35);
+}
+
+
+/* Logout */
+
+.logout-btn {
+  padding: 10px 18px;
+
+  border: none;
+
+  border-radius: 999px;
+
+  background: linear-gradient(
+    135deg,
+    #15803d,
+    #22c55e
+  );
+
+  color: white;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 5px 15px rgba(34, 197, 94, 0.25);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.logout-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 20px rgba(34, 197, 94, 0.35);
+}
+
+
+/* =========================================================
+   MOBILE MENU BUTTON
+========================================================= */
+
+.menu-icon {
+  display: none;
+
+  width: 42px;
+  height: 42px;
+
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #f0fdf4;
+
+  color: #166534;
+
+  font-size: 20px;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.menu-icon:hover {
+  background: #dcfce7;
+
+  transform: scale(1.05);
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1150px) {
+
+  .navbar {
+    gap: 12px;
+    padding: 11px 18px;
+  }
+
+  .nav-links {
+    gap: 2px;
+  }
+
+  .nav-links a {
+    padding: 8px 8px;
+    font-size: 13px;
+  }
+
+  .logo-text small {
+    display: none;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .navbar {
+    width: calc(100% - 20px);
+
+    margin: 10px auto;
+
+    padding: 10px 14px;
+
+    top: 10px;
+
+    border-radius: 16px;
+  }
+
+
+  .logo-circle {
+    width: 42px;
+    height: 42px;
+
+    font-size: 19px;
+  }
+
+
+  .logo-text h2 {
+    font-size: 19px;
+  }
+
+
+  /* Show hamburger */
+
+  .menu-icon {
+    display: flex;
+
+    margin-left: auto;
+  }
+
+
+  /* Hide desktop actions temporarily */
+
+  .navbar-actions {
+    order: 3;
+  }
+
+
+  /* Mobile navigation */
+
+  .nav-links {
+
+    position: absolute;
+
+    top: calc(100% + 10px);
+
+    left: 0;
+
+    width: 100%;
+
+    padding: 14px;
+
+    display: none;
+
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 4px;
+
+    background: rgba(255, 255, 255, 0.98);
+
+    border: 1px solid rgba(34, 197, 94, 0.12);
+
+    border-radius: 16px;
+
+    box-shadow:
+      0 12px 30px rgba(0, 0, 0, 0.12);
+
+    backdrop-filter: blur(12px);
+  }
+
+
+  .nav-links.active {
+    display: flex;
+
+    animation: menuSlide 0.3s ease;
+  }
+
+
+  @keyframes menuSlide {
+
+    from {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+  }
+
+
+  .nav-links a {
+    width: 100%;
+
+    padding: 12px;
+
+    text-align: center;
+
+    font-size: 15px;
+  }
+
+
+  .nav-links a.active::after {
+    display: none;
+  }
+
+
+  .theme-toggle {
+    width: 38px;
+    height: 38px;
+  }
+
+
+  .login-btn,
+  .logout-btn {
+    padding: 9px 14px;
+
+    font-size: 13px;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 520px) {
+
+  .navbar {
+    width: calc(100% - 12px);
+
+    padding: 9px 11px;
+  }
+
+
+  .logo-circle {
+    width: 38px;
+    height: 38px;
+
+    font-size: 17px;
+  }
+
+
+  .logo-text h2 {
+    font-size: 17px;
+  }
+
+
+  .navbar-actions {
+    gap: 6px;
+  }
+
+
+  .login-btn,
+  .logout-btn {
+    padding: 8px 11px;
+
+    font-size: 12px;
+  }
+
+
+  .login-btn svg {
+    display: none;
+  }
+
+}
+
+
+/* =========================================================
+   DARK MODE
+========================================================= */
+
+.dark-theme {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+
+.dark-theme .navbar {
+
+  background: rgba(15, 23, 42, 0.96);
+
+  border-color: rgba(74, 222, 128, 0.15);
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+
+.dark-theme .logo-text h2 {
+  color: #f8fafc;
+}
+
+
+.dark-theme .logo-text h2 span {
+  color: #4ade80;
+}
+
+
+.dark-theme .logo-text small {
+  color: #94a3b8;
+}
+
+
+.dark-theme .nav-links a {
+  color: #cbd5e1;
+}
+
+
+.dark-theme .nav-links a:hover,
+.dark-theme .nav-links a.active {
+
+  color: #4ade80;
+
+  background: rgba(74, 222, 128, 0.10);
+}
+
+
+.dark-theme .theme-toggle {
+
+  background: #1e293b;
+
+  color: #facc15;
+
+  border-color: #334155;
+}
+
+
+.dark-theme .theme-toggle:hover {
+  background: #334155;
+}
+
+
+.dark-theme .menu-icon {
+
+  background: #1e293b;
+
+  color: #4ade80;
+}
+
+
+.dark-theme .nav-links {
+
+  background: rgba(15, 23, 42, 0.98);
+
+  border-color: rgba(74, 222, 128, 0.15);
+}
+
+
+.dark-theme .nav-links a {
+  color: #e2e8f0;
+}
+
+
+.dark-theme .nav-links a:hover,
+.dark-theme .nav-links a.active {
+  color: #4ade80;
+}
+
+
+.dark-theme .login-btn,
+.dark-theme .logout-btn {
+
+  background: linear-gradient(
+    135deg,
+    #16a34a,
+    #22c55e
+  );
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+.nav-links a:focus-visible,
+.login-btn:focus-visible,
+.logout-btn:focus-visible,
+.theme-toggle:focus-visible,
+.menu-icon:focus-visible {
+
+  outline: 3px solid rgba(34, 197, 94, 0.35);
+
+  outline-offset: 3px;
+}

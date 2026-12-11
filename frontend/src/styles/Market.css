@@ -1,0 +1,664 @@
+/* =========================================================
+   KRISHISAHAY - MARKET PRICE PAGE
+   ========================================================= */
+
+.market-page {
+  min-height: 100vh;
+  padding: 110px 6% 60px;
+  background: linear-gradient(180deg, #f4fbf6 0%, #ffffff 100%);
+  color: #123c2a;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.market-hero {
+  max-width: 1100px;
+  margin: 0 auto 30px;
+  padding: 35px 40px;
+
+  display: flex;
+  align-items: center;
+  gap: 24px;
+
+  background: linear-gradient(135deg, #e8f8ee, #f8fcf9);
+  border: 1px solid #ccebd8;
+  border-radius: 24px;
+
+  box-shadow: 0 10px 30px rgba(25, 135, 84, 0.08);
+}
+
+.market-icon {
+  width: 72px;
+  height: 72px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  background: #198754;
+  color: white;
+
+  border-radius: 20px;
+  font-size: 30px;
+
+  box-shadow: 0 8px 20px rgba(25, 135, 84, 0.25);
+}
+
+.market-hero span {
+  display: inline-block;
+
+  margin-bottom: 7px;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  letter-spacing: 1.2px;
+  color: #198754;
+}
+
+.market-hero h1 {
+  margin: 0;
+
+  font-size: 42px;
+  line-height: 1.1;
+
+  color: #123c2a;
+}
+
+.market-hero h1 strong {
+  color: #198754;
+}
+
+.market-hero p {
+  margin: 12px 0 0;
+
+  max-width: 700px;
+
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   SEARCH BAR
+   ========================================================= */
+
+.market-search {
+  max-width: 1100px;
+  margin: 0 auto 30px;
+
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 10px 12px 10px 20px;
+
+  background: white;
+  border: 1px solid #d8e9df;
+  border-radius: 16px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+
+  box-sizing: border-box;
+}
+
+.market-search > svg {
+  flex-shrink: 0;
+
+  color: #198754;
+  font-size: 19px;
+}
+
+.market-search input {
+  flex: 1;
+
+  min-width: 0;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  font-size: 16px;
+  color: #123c2a;
+}
+
+.market-search input::placeholder {
+  color: #94a3b8;
+}
+
+.market-search button {
+  padding: 13px 24px;
+
+  border: none;
+  border-radius: 11px;
+
+  background: #198754;
+  color: white;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.market-search button:hover {
+  background: #146c43;
+  transform: translateY(-1px);
+}
+
+.market-search button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+
+/* =========================================================
+   ERROR
+   ========================================================= */
+
+.market-error {
+  max-width: 1100px;
+  margin: 0 auto 25px;
+
+  padding: 14px 18px;
+
+  background: #fff4f4;
+  border: 1px solid #fecaca;
+  border-radius: 12px;
+
+  color: #b91c1c;
+
+  font-size: 14px;
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   LOADING
+   ========================================================= */
+
+.market-loading {
+  max-width: 1100px;
+  margin: 50px auto;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 45px;
+
+  color: #198754;
+}
+
+.market-loading svg {
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.market-loading p {
+  margin: 0;
+
+  color: #64748b;
+  font-size: 15px;
+}
+
+
+/* =========================================================
+   RESULTS
+   ========================================================= */
+
+.market-results {
+  max-width: 1100px;
+  margin: 0 auto 35px;
+}
+
+.market-results h2 {
+  margin: 0 0 20px;
+
+  font-size: 25px;
+  color: #123c2a;
+}
+
+
+/* =========================================================
+   PRICE GRID
+   ========================================================= */
+
+.market-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 22px;
+}
+
+
+/* =========================================================
+   MARKET CARD
+   ========================================================= */
+
+.market-card {
+  padding: 24px;
+
+  background: white;
+
+  border: 1px solid #dceee3;
+  border-radius: 20px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.055);
+
+  transition: 0.25s ease;
+
+  box-sizing: border-box;
+}
+
+.market-card:hover {
+  transform: translateY(-4px);
+
+  border-color: #a9d9bc;
+
+  box-shadow: 0 14px 35px rgba(25, 135, 84, 0.12);
+}
+
+
+/* =========================================================
+   CARD TOP
+   ========================================================= */
+
+.market-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 15px;
+}
+
+.market-card-top h3 {
+  margin: 0;
+
+  font-size: 22px;
+
+  color: #123c2a;
+}
+
+.market-card-top svg {
+  color: #198754;
+  font-size: 22px;
+}
+
+
+/* =========================================================
+   LOCATION
+   ========================================================= */
+
+.market-location {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+
+  margin-bottom: 22px;
+
+  color: #64748b;
+
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.market-location svg {
+  flex-shrink: 0;
+
+  margin-top: 3px;
+
+  color: #198754;
+}
+
+
+/* =========================================================
+   MAIN PRICE
+   ========================================================= */
+
+.price-main {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+
+  margin-bottom: 20px;
+
+  color: #198754;
+}
+
+.price-main svg {
+  font-size: 21px;
+}
+
+.price-main strong {
+  font-size: 34px;
+  font-weight: 800;
+}
+
+.price-main span {
+  color: #64748b;
+
+  font-size: 14px;
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   MINIMUM / MAXIMUM
+   ========================================================= */
+
+.price-range {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 12px;
+
+  margin-bottom: 20px;
+}
+
+.price-range > div {
+  padding: 13px;
+
+  background: #f5faf7;
+
+  border: 1px solid #e0eee5;
+  border-radius: 12px;
+}
+
+.price-range span {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #64748b;
+
+  font-size: 12px;
+}
+
+.price-range strong {
+  color: #123c2a;
+
+  font-size: 16px;
+}
+
+
+/* =========================================================
+   DATE
+   ========================================================= */
+
+.market-card small {
+  display: block;
+
+  padding-top: 14px;
+
+  border-top: 1px solid #edf2ef;
+
+  color: #64748b;
+
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.market-empty {
+  max-width: 700px;
+
+  margin: 70px auto;
+
+  padding: 45px 25px;
+
+  text-align: center;
+
+  background: white;
+
+  border: 1px dashed #b9dcca;
+  border-radius: 20px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+}
+
+.market-empty svg {
+  margin-bottom: 12px;
+
+  color: #198754;
+  font-size: 42px;
+}
+
+.market-empty h3 {
+  margin: 5px 0 8px;
+
+  color: #123c2a;
+
+  font-size: 22px;
+}
+
+.market-empty p {
+  margin: 0;
+
+  color: #64748b;
+
+  font-size: 14px;
+}
+
+
+/* =========================================================
+   OFFICIAL GOVERNMENT MARKET SOURCE
+   ========================================================= */
+
+.official-market-section {
+  max-width: 900px;
+
+  margin: 35px auto;
+
+  padding: 25px;
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  background: #f1f8f4;
+
+  border: 1px solid #c8e6d2;
+  border-radius: 16px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+
+  box-sizing: border-box;
+}
+
+.official-market-icon {
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #198754;
+  color: white;
+
+  border-radius: 50%;
+
+  font-size: 23px;
+
+  flex-shrink: 0;
+}
+
+.official-market-content {
+  flex: 1;
+}
+
+.official-market-label {
+  display: inline-block;
+
+  margin-bottom: 6px;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  color: #198754;
+
+  letter-spacing: 0.8px;
+}
+
+.official-market-content h3 {
+  margin: 0 0 8px;
+
+  font-size: 21px;
+
+  color: #14532d;
+}
+
+.official-market-content p {
+  margin: 0 0 16px;
+
+  color: #4b5563;
+
+  line-height: 1.5;
+}
+
+.official-market-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 11px 18px;
+
+  background: #198754;
+  color: white;
+
+  border-radius: 8px;
+
+  text-decoration: none;
+
+  font-weight: 600;
+
+  transition: all 0.2s ease;
+}
+
+.official-market-button:hover {
+  background: #146c43;
+
+  transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+  .market-page {
+    padding: 95px 18px 45px;
+  }
+
+  .market-hero {
+    padding: 25px;
+    gap: 16px;
+
+    border-radius: 18px;
+  }
+
+  .market-icon {
+    width: 58px;
+    height: 58px;
+
+    border-radius: 16px;
+
+    font-size: 24px;
+  }
+
+  .market-hero h1 {
+    font-size: 32px;
+  }
+
+  .market-hero p {
+    font-size: 14px;
+  }
+
+  .market-search {
+    padding: 9px 10px 9px 15px;
+  }
+
+  .market-search button {
+    padding: 12px 16px;
+  }
+
+  .market-results h2 {
+    font-size: 22px;
+  }
+
+  .market-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .official-market-section {
+    margin: 25px auto;
+  }
+}
+
+
+@media (max-width: 600px) {
+
+  .market-page {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .market-hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .market-hero h1 {
+    font-size: 28px;
+  }
+
+  .market-search {
+    flex-wrap: wrap;
+  }
+
+  .market-search input {
+    width: calc(100% - 40px);
+  }
+
+  .market-search button {
+    width: 100%;
+  }
+
+  .price-main strong {
+    font-size: 30px;
+  }
+
+  .official-market-section {
+    flex-direction: column;
+    align-items: flex-start;
+
+    margin: 25px 0;
+    padding: 22px;
+  }
+
+  .official-market-button {
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+}

@@ -1,0 +1,351 @@
+.history-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 25px;
+}
+
+.history-header {
+    margin-bottom: 30px;
+}
+
+.history-header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.history-header p {
+    color: #666;
+    margin-top: 8px;
+}
+
+
+/* ================================
+   STATISTICS
+================================ */
+
+.history-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.stat-icon {
+    font-size: 30px;
+}
+
+.stat-card h3 {
+    margin: 0;
+    font-size: 25px;
+}
+
+.stat-card p {
+    margin: 5px 0 0;
+    color: #777;
+}
+
+
+/* ================================
+   SEARCH + FILTER
+================================ */
+
+.history-controls {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.history-search {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 15px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.history-search input {
+    width: 100%;
+    padding: 13px 5px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+.history-controls select {
+    padding: 13px 18px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: white;
+    cursor: pointer;
+}
+
+
+/* ================================
+   DATE SECTION
+================================ */
+
+.history-section {
+    margin-bottom: 35px;
+}
+
+.history-date {
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+
+/* ================================
+   HISTORY GRID
+================================ */
+
+.history-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+
+/* ================================
+   HISTORY CARD
+================================ */
+
+.history-card {
+    background: white;
+    padding: 22px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease;
+}
+
+.history-card:hover {
+    transform: translateY(-3px);
+}
+
+.history-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.history-card h3 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.history-date-small {
+    font-size: 12px;
+    color: #777;
+}
+
+
+/* ================================
+   PROBLEM
+================================ */
+
+.problem-box {
+    margin-top: 18px;
+    padding: 15px;
+    background: #f8f8f8;
+    border-radius: 10px;
+}
+
+.problem-box strong {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.problem-box p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+
+/* ================================
+   ADVICE
+================================ */
+
+.advice-preview {
+    margin-top: 15px;
+}
+
+.advice-preview strong {
+    display: block;
+    margin-bottom: 7px;
+}
+
+.advice-preview p {
+    color: #555;
+    line-height: 1.6;
+}
+
+
+/* ================================
+   BUTTON
+================================ */
+
+.view-advice-btn {
+    margin-top: 15px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #2e7d32;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.view-advice-btn:hover {
+    background: #256b29;
+}
+
+
+/* ================================
+   EMPTY STATE
+================================ */
+
+.empty-history {
+    text-align: center;
+    padding: 70px 20px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.empty-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.empty-history h2 {
+    margin: 0 0 10px;
+}
+
+.empty-history p {
+    color: #777;
+}
+
+
+/* ================================
+   LOADING
+================================ */
+
+.history-loading {
+    text-align: center;
+    padding: 80px 20px;
+    font-size: 18px;
+}
+
+
+/* ================================
+   MODAL
+================================ */
+
+.advice-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 9999;
+}
+
+.advice-modal {
+    position: relative;
+    width: 100%;
+    max-width: 700px;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 30px;
+    background: white;
+    border-radius: 16px;
+}
+
+.modal-close {
+    position: absolute;
+    right: 18px;
+    top: 15px;
+    border: none;
+    background: transparent;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.advice-modal h2 {
+    margin-top: 0;
+    padding-right: 30px;
+}
+
+.modal-info {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.modal-section {
+    margin-top: 20px;
+}
+
+.modal-section h3 {
+    margin-bottom: 8px;
+}
+
+.modal-section p {
+    line-height: 1.7;
+}
+
+.full-advice {
+    white-space: pre-line;
+}
+
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 800px) {
+
+    .history-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .history-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .history-controls {
+        flex-direction: column;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .history-container {
+        padding: 25px 15px;
+    }
+
+    .history-header h1 {
+        font-size: 26px;
+    }
+
+    .history-card-top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
